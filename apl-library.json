@@ -1,0 +1,20 @@
+{
+  "name": "advanced_speedtest_cli",
+  "package": "adv-speedtest-cli",
+  "version": "1.0.0",
+  "title": "مكتبة advanced_speedtest_cli للغة APL",
+  "description": "مكتبة advanced_speedtest_cli للغة APL. كلمات عربية للغة APL تلف حزمة advanced_speedtest_cli.",
+  "entry": "advanced_speedtest_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adv-speedtest-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "advanced_speedtest_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-advanced_speedtest_cli"
+}
