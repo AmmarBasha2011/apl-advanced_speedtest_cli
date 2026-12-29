@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة advanced_speedtest_cli للغة APL
 
 مكتبة advanced_speedtest_cli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `advanced_speedtest_cli`.
